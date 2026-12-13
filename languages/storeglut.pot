@@ -1,0 +1,898 @@
+# Copyright (C) 2026 StoreGlut
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: StoreGlut 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/storeglut\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-21T09:57:16+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: storeglut\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css:2
+#: style.css:3
+msgid "StoreGlut"
+msgstr ""
+
+#. Description of the theme
+#: style.css:4
+msgid "A clean, premium WooCommerce storefront theme for furniture, decor and lifestyle shops. A sliding hero, category circles, tabbed bestsellers, a shoppable room image and a journal, with full support for the WooCommerce shop, product, cart, checkout and account pages. Everything is editable from the Customizer."
+msgstr ""
+
+#: 404.php:14
+msgid "Page not found"
+msgstr ""
+
+#: 404.php:19
+msgid "This room is still being designed"
+msgstr ""
+
+#: 404.php:20
+msgid "The page you are looking for doesn’t exist or has moved."
+msgstr ""
+
+#: 404.php:21
+msgid "Back to home"
+msgstr ""
+
+#: 404.php:23
+msgid "Browse the shop"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: comments.php:22
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:38
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:46
+msgid "Leave a comment"
+msgstr ""
+
+#: comments.php:49
+msgid "Post comment"
+msgstr ""
+
+#: footer.php:47
+msgid "Follow us:"
+msgstr ""
+
+#. translators: 1: year, 2: site name.
+#: footer.php:106
+#, php-format
+msgid "© %1$s %2$s. All rights reserved."
+msgstr ""
+
+#: footer.php:110
+msgid "https://wordpress.org/"
+msgstr ""
+
+#: footer.php:110
+msgid "Proudly powered by WordPress"
+msgstr ""
+
+#: footer.php:115
+msgid "Back to top"
+msgstr ""
+
+#: functions.php:52
+msgid "Category bar (under the header)"
+msgstr ""
+
+#: functions.php:53
+msgid "Top bar links"
+msgstr ""
+
+#: functions.php:54
+msgid "Footer links"
+msgstr ""
+
+#: functions.php:75
+msgid "Blog sidebar"
+msgstr ""
+
+#: functions.php:77
+msgid "Shown beside the journal (blog) pages."
+msgstr ""
+
+#: functions.php:86
+#: inc/woocommerce.php:99
+msgid "Shop filters"
+msgstr ""
+
+#: functions.php:88
+msgid "Shown beside the shop. Add the WooCommerce filter widgets here."
+msgstr ""
+
+#: functions.php:97
+msgid "Footer contact column"
+msgstr ""
+
+#: functions.php:99
+msgid "Third footer column. Leave empty to show the contact details from the Customizer."
+msgstr ""
+
+#: functions.php:135
+#: template-parts/home/story.php:34
+msgid "Read more"
+msgstr ""
+
+#: functions.php:136
+msgid "Read less"
+msgstr ""
+
+#. translators: %d: slide number.
+#: functions.php:138
+#, php-format
+msgid "Go to slide %d"
+msgstr ""
+
+#: header.php:27
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:31
+msgid "Top bar"
+msgstr ""
+
+#: header.php:65
+msgid "Open menu"
+msgstr ""
+
+#: header.php:72
+#: header.php:148
+#: header.php:152
+#: inc/template-tags.php:179
+#: inc/woocommerce.php:110
+#: searchform.php:17
+#: sidebar.php:23
+msgid "Search"
+msgstr ""
+
+#: header.php:76
+#: header.php:82
+#: header.php:143
+#: inc/template-tags.php:332
+msgid "My account"
+msgstr ""
+
+#: header.php:76
+msgid "Login / Register"
+msgstr ""
+
+#: header.php:82
+msgid "Login"
+msgstr ""
+
+#: header.php:89
+#: inc/customizer.php:126
+#: inc/woocommerce.php:114
+#: sidebar.php:27
+msgid "Categories"
+msgstr ""
+
+#: header.php:111
+msgid "Mobile menu"
+msgstr ""
+
+#: header.php:114
+msgid "Close menu"
+msgstr ""
+
+#: header.php:140
+#: inc/template-tags.php:171
+msgid "Home"
+msgstr ""
+
+#: header.php:142
+msgid "Shop all"
+msgstr ""
+
+#: header.php:145
+#: inc/template-tags.php:174
+#: inc/template-tags.php:185
+#: inc/template-tags.php:287
+#: inc/template-tags.php:334
+msgid "Journal"
+msgstr ""
+
+#: header.php:149
+msgid "Close search"
+msgstr ""
+
+#: header.php:151
+msgid "Search the shop"
+msgstr ""
+
+#: header.php:168
+#: header.php:170
+msgid "Shopping cart"
+msgstr ""
+
+#: header.php:171
+msgid "Close cart"
+msgstr ""
+
+#: inc/customizer.php:47
+msgid "Phone number"
+msgstr ""
+
+#: inc/customizer.php:48
+msgid "Highlight link text"
+msgstr ""
+
+#: inc/customizer.php:48
+msgid "Talk to a designer"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Highlight link URL"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Initials in the avatar bubbles (comma separated, up to 3)"
+msgstr ""
+
+#: inc/customizer.php:51
+msgid "Delivery note beside the category bar"
+msgstr ""
+
+#: inc/customizer.php:51
+msgid "Free delivery on orders over $1,500"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "Twin Bottle Vases"
+msgstr ""
+
+#: inc/customizer.php:55
+msgid "Decor"
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Scarlet Wingback"
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Armchairs"
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Cognac Leather Sofa"
+msgstr ""
+
+#: inc/customizer.php:57
+msgid "Sofas"
+msgstr ""
+
+#. translators: %d: slide number.
+#: inc/customizer.php:61
+#, php-format
+msgid "Slide %d: "
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "heading"
+msgstr ""
+
+#: inc/customizer.php:63
+msgid "designer name (optional)"
+msgstr ""
+
+#: inc/customizer.php:64
+msgid "price text"
+msgstr ""
+
+#: inc/customizer.php:65
+msgid "category name"
+msgstr ""
+
+#: inc/customizer.php:66
+msgid "button link"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "image"
+msgstr ""
+
+#: inc/customizer.php:71
+msgid "Categories: heading"
+msgstr ""
+
+#: inc/customizer.php:71
+msgid "Shop by category"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Categories: sub heading"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Hand-picked pieces and new collections for every room"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Bestsellers: heading"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "This week’s bestsellers"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Shop by tag: heading"
+msgstr ""
+
+#: inc/customizer.php:74
+msgid "Shop by maker"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "Shop by tag: sub heading"
+msgstr ""
+
+#: inc/customizer.php:75
+msgid "Small workshops we’re proud to work with"
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Collections: heading"
+msgstr ""
+
+#: inc/customizer.php:76
+msgid "Our collections"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Collections: sub heading"
+msgstr ""
+
+#: inc/customizer.php:77
+msgid "Rooms styled by our design team, ready to shop"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "Collection note 1: title"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "ARDEN"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Collection note 1: text"
+msgstr ""
+
+#: inc/customizer.php:79
+msgid "Soft forms, pale oak and linen in quiet, natural tones."
+msgstr ""
+
+#: inc/customizer.php:80
+msgid "Collection note 1: link"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Collection note 2: title"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "MERRIN"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Collection note 2: text"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Restored classics in walnut and cherry, made for everyday life."
+msgstr ""
+
+#: inc/customizer.php:83
+msgid "Collection note 2: link"
+msgstr ""
+
+#: inc/customizer.php:84
+msgid "Collection note link label"
+msgstr ""
+
+#: inc/customizer.php:84
+#: template-parts/home/collections.php:17
+msgid "Shop the collection"
+msgstr ""
+
+#. translators: %d: tile number.
+#: inc/customizer.php:88
+#, php-format
+msgid "Collection tile %d: image"
+msgstr ""
+
+#. translators: %d: tile number.
+#: inc/customizer.php:90
+#, php-format
+msgid "Collection tile %d: link"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "Featured edit: heading"
+msgstr ""
+
+#: inc/customizer.php:92
+msgid "This week’s featured edit"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "Featured edit: sub heading"
+msgstr ""
+
+#: inc/customizer.php:93
+msgid "The pieces everyone is asking about"
+msgstr ""
+
+#: inc/customizer.php:94
+msgid "Featured edit: room image (hotspots show your featured products)"
+msgstr ""
+
+#: inc/customizer.php:95
+msgid "Guide: heading"
+msgstr ""
+
+#: inc/customizer.php:95
+msgid "How to choose furniture"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "Guide: lead line"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "The rooms you use most deserve the most thought."
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Guide: text"
+msgstr ""
+
+#: inc/customizer.php:97
+msgid "Your living room is where the day begins and ends, where friends gather and where you finally sit down. Choose pieces that welcome people in, feel good to use, and stand up to everyday life for years to come."
+msgstr ""
+
+#: inc/customizer.php:98
+msgid "Guide: bullet points (one per line)"
+msgstr ""
+
+#: inc/customizer.php:98
+msgid ""
+"Pick one colour family and a single main wood\n"
+"Measure the room, then measure it again\n"
+"Leave space: buy fewer, better pieces"
+msgstr ""
+
+#: inc/customizer.php:99
+msgid "Guide: image"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Guide card: small label"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Inside the workshop"
+msgstr ""
+
+#: inc/customizer.php:101
+msgid "Guide card: title"
+msgstr ""
+
+#: inc/customizer.php:101
+msgid "The MERRIN restoration"
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Guide card: link"
+msgstr ""
+
+#: inc/customizer.php:103
+msgid "Guide card: image"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "Journal: heading"
+msgstr ""
+
+#: inc/customizer.php:104
+msgid "From the journal"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Journal: link label"
+msgstr ""
+
+#: inc/customizer.php:105
+msgid "Visit the journal →"
+msgstr ""
+
+#: inc/customizer.php:106
+msgid "Story: heading"
+msgstr ""
+
+#: inc/customizer.php:106
+msgid "Timeless furniture and decor, online and in our showrooms"
+msgstr ""
+
+#: inc/customizer.php:107
+msgid "Story: first paragraph"
+msgstr ""
+
+#: inc/customizer.php:107
+msgid "StoreGlut brings together carefully restored classics and new pieces made to order by small workshops. Chairs, sofas, tables, storage, beds, rugs, lighting and decor, all chosen to be lived with for decades."
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "Story: sub heading"
+msgstr ""
+
+#: inc/customizer.php:108
+msgid "Made to last, made to order"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Story: second paragraph"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Our modern pieces are built in solid wood and natural fabrics once you order them, so there’s less waste and more choice. Our restored classics are cleaned, repaired and refinished by hand."
+msgstr ""
+
+#: inc/customizer.php:110
+msgid "Story: bullet points (one per line)"
+msgstr ""
+
+#: inc/customizer.php:110
+msgid ""
+"Free design advice in store or by video call\n"
+"White-glove delivery and assembly\n"
+"A five-year warranty on every frame"
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "Free delivery"
+msgstr ""
+
+#: inc/customizer.php:114
+msgid "On orders over $1,500"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "30-day returns"
+msgstr ""
+
+#: inc/customizer.php:115
+msgid "From the day it arrives"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "Design advice"
+msgstr ""
+
+#: inc/customizer.php:116
+msgid "Free, in store or online"
+msgstr ""
+
+#: inc/customizer.php:117
+msgid "5-year warranty"
+msgstr ""
+
+#: inc/customizer.php:117
+msgid "On every frame"
+msgstr ""
+
+#. translators: %d: perk number.
+#: inc/customizer.php:121
+#, php-format
+msgid "Perk %d: "
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "title"
+msgstr ""
+
+#: inc/customizer.php:123
+msgid "text"
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "First column heading"
+msgstr ""
+
+#: inc/customizer.php:125
+msgid "The studio"
+msgstr ""
+
+#: inc/customizer.php:126
+msgid "Categories column heading"
+msgstr ""
+
+#: inc/customizer.php:127
+msgid "Contact column heading"
+msgstr ""
+
+#: inc/customizer.php:127
+msgid "Contact us"
+msgstr ""
+
+#: inc/customizer.php:128
+msgid "Address"
+msgstr ""
+
+#: inc/customizer.php:128
+msgid "12 Maker’s Row, Bath"
+msgstr ""
+
+#: inc/customizer.php:129
+msgid "Email address"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Opening hours"
+msgstr ""
+
+#: inc/customizer.php:130
+msgid "Mon–Sat, 10:00–18:00"
+msgstr ""
+
+#: inc/customizer.php:131
+msgid "Copyright text (leave empty to show the site name and year)"
+msgstr ""
+
+#. translators: %s: social network name.
+#: inc/customizer.php:134
+#, php-format
+msgid "%s URL"
+msgstr ""
+
+#: inc/customizer.php:175
+msgid "StoreGlut options"
+msgstr ""
+
+#: inc/customizer.php:181
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:182
+msgid "Home: hero slider"
+msgstr ""
+
+#: inc/customizer.php:183
+msgid "Home: sections"
+msgstr ""
+
+#: inc/customizer.php:184
+msgid "Footer"
+msgstr ""
+
+#: inc/template-tags.php:164
+#: inc/template-tags.php:188
+msgid "Breadcrumb"
+msgstr ""
+
+#. translators: %d: minutes.
+#: inc/template-tags.php:245
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:255
+msgid "Previous"
+msgstr ""
+
+#: inc/template-tags.php:256
+msgid "Next"
+msgstr ""
+
+#: inc/template-tags.php:268
+msgid "Search for products"
+msgstr ""
+
+#: inc/template-tags.php:271
+#: searchform.php:15
+msgid "Search for:"
+msgstr ""
+
+#: inc/template-tags.php:285
+#: inc/template-tags.php:331
+msgid "Shop"
+msgstr ""
+
+#. translators: %d: number of items in the cart.
+#: inc/template-tags.php:310
+#, php-format
+msgid "%d item in cart"
+msgid_plural "%d items in cart"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/template-tags.php:357
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/woocommerce.php:119
+msgid "Filter by price"
+msgstr ""
+
+#: inc/woocommerce.php:120
+msgid "Rating"
+msgstr ""
+
+#: inc/woocommerce.php:124
+msgid "Top rated"
+msgstr ""
+
+#: inc/woocommerce.php:139
+msgid "Filters"
+msgstr ""
+
+#: index.php:17
+msgid "The journal"
+msgstr ""
+
+#: index.php:23
+msgid "Interiors, styling ideas and care guides from our design team."
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:17
+#, php-format
+msgid "Search results for “%s”"
+msgstr ""
+
+#: searchform.php:16
+msgid "Search…"
+msgstr ""
+
+#: sidebar.php:12
+msgid "Sidebar"
+msgstr ""
+
+#: sidebar.php:35
+msgid "Recent posts"
+msgstr ""
+
+#: sidebar.php:40
+#: template-parts/content-single.php:34
+msgid "Tags"
+msgstr ""
+
+#. translators: %s: author name.
+#: single.php:24
+#, php-format
+msgid "By %s"
+msgstr ""
+
+#: single.php:54
+msgid "Keep reading"
+msgstr ""
+
+#: single.php:54
+msgid "Related articles"
+msgstr ""
+
+#: template-parts/content-card.php:32
+msgid "Continue reading →"
+msgstr ""
+
+#: template-parts/content-none.php:13
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Sorry, nothing matched your search. Please try again with different words."
+msgstr ""
+
+#: template-parts/content-none.php:17
+msgid "There is nothing to show here yet."
+msgstr ""
+
+#: template-parts/content-page.php:18
+msgid "Page links"
+msgstr ""
+
+#: template-parts/content-page.php:18
+#: template-parts/content-single.php:26
+msgid "Pages:"
+msgstr ""
+
+#: template-parts/content-single.php:26
+msgid "Post pages"
+msgstr ""
+
+#: template-parts/content-single.php:40
+msgid "Written by"
+msgstr ""
+
+#: template-parts/content-single.php:51
+msgid "Post navigation"
+msgstr ""
+
+#: template-parts/content-single.php:53
+msgid "← Previous"
+msgstr ""
+
+#: template-parts/content-single.php:58
+msgid "Next →"
+msgstr ""
+
+#: template-parts/home/bestsellers.php:24
+msgid "All"
+msgstr ""
+
+#. translators: %s: product name.
+#: template-parts/home/featured.php:54
+#, php-format
+msgid "Show %s"
+msgstr ""
+
+#: template-parts/home/hero.php:33
+msgid "Featured"
+msgstr ""
+
+#. translators: %s: category name link.
+#: template-parts/home/hero.php:49
+#, php-format
+msgid "Discover more pieces in the %s category"
+msgstr ""
+
+#: template-parts/home/hero.php:59
+msgid "by"
+msgstr ""
+
+#: template-parts/home/hero.php:63
+msgid "Shop now"
+msgstr ""
+
+#: template-parts/home/hero.php:74
+msgid "Previous slide"
+msgstr ""
+
+#: template-parts/home/hero.php:75
+msgid "Next slide"
+msgstr ""
+
+#: template-parts/home/journal.php:51
+msgid "Continue reading"
+msgstr ""
+
+#. translators: %d: number of products.
+#: template-parts/home/tags.php:65
+#, php-format
+msgid "%d product"
+msgid_plural "%d products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: woocommerce/content-product.php:39
+msgid "Sale"
+msgstr ""
+
+#: woocommerce/content-product.php:54
+msgid "New"
+msgstr ""
+
+#. Template Name of the theme
+#: page-templates/storefront-home.php
+msgid "Storefront Home"
+msgstr ""

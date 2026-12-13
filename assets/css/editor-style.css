@@ -1,0 +1,14 @@
+/*
+ * StoreGlut: editor styles.
+ * Mirrors the front end typography so content looks the same while editing.
+ */
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/jost-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/jost-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Karla';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/karla-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Karla';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/karla-latin-700-normal.woff2) format('woff2')}
+
+.editor-styles-wrapper,.editor-styles-wrapper p,.editor-styles-wrapper li{font-family:'Karla',Arial,Helvetica,sans-serif;color:#23261f;font-size:16px;line-height:1.8}
+.editor-styles-wrapper h1,.editor-styles-wrapper h2,.editor-styles-wrapper h3,.editor-styles-wrapper h4,.editor-styles-wrapper .editor-post-title__input{font-family:'Jost',Arial,Helvetica,sans-serif;font-weight:500;color:#23261f;line-height:1.15}
+.editor-styles-wrapper a{color:#4c614e}
+.editor-styles-wrapper blockquote{margin:28px 0;padding:22px 28px;border-left:4px solid #5f7a61;background:#f4f2ed;font-family:'Jost',Arial,sans-serif;font-size:21px;line-height:1.5}
+.editor-styles-wrapper .wp-block-button__link{background:#5f7a61;color:#fff;border-radius:30px;padding:14px 30px}
