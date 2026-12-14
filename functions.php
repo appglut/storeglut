@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STOREGLUT_VERSION', '1.0.4' );
+define( 'STOREGLUT_VERSION', '1.1.0' );
 
 /**
  * Sets up theme defaults and registers support for WordPress features.
@@ -114,6 +114,11 @@ function storeglut_scripts() {
 
 	wp_enqueue_style( 'storeglut-style', get_stylesheet_uri(), array(), $version );
 
+	$color_css = storeglut_color_css();
+	if ( $color_css ) {
+		wp_add_inline_style( 'storeglut-style', $color_css );
+	}
+
 	if ( storeglut_is_woocommerce_active() ) {
 		wp_enqueue_style( 'storeglut-woocommerce', get_template_directory_uri() . '/assets/css/woocommerce.css', array( 'storeglut-style' ), $version );
 	}
@@ -184,6 +189,7 @@ function storeglut_is_woocommerce_active() {
 require get_template_directory() . '/inc/icons.php';
 require get_template_directory() . '/inc/template-tags.php';
 require get_template_directory() . '/inc/customizer.php';
+require get_template_directory() . '/inc/colors.php';
 if ( storeglut_is_woocommerce_active() ) {
 	require get_template_directory() . '/inc/woocommerce.php';
 }

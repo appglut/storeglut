@@ -1,9 +1,9 @@
 === StoreGlut ===
 Contributors: appglut
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: e-commerce, blog, two-columns, right-sidebar, custom-logo, custom-menu, featured-images, footer-widgets, threaded-comments, translation-ready, theme-options
@@ -65,6 +65,9 @@ StoreGlut does not collect, store or send any user data, does not set cookies of
 
 == Changelog ==
 
+= 1.1.0 =
+* Added accent, text and page background colour options in the Customizer, under Colors.
+
 = 1.0.4 =
 * Smaller screenshot file for faster loading.
 
@@ -85,6 +88,9 @@ StoreGlut does not collect, store or send any user data, does not set cookies of
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Added accent, text and page background colour options in the Customizer, under Colors.
 
 = 1.0.4 =
 Smaller screenshot file for faster loading.

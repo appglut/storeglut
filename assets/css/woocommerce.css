@@ -74,7 +74,7 @@ ul.products.grid .pc{margin:0;width:auto;float:none}
 .woocommerce-pagination{margin-top:44px}
 .woocommerce-pagination ul.page-numbers{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;border:0;margin:0}
 .woocommerce-pagination ul.page-numbers li{border:0;float:none;margin:0;overflow:visible}
-.woocommerce-pagination .page-numbers a,.woocommerce-pagination .page-numbers span{min-width:42px;height:42px;display:inline-grid;place-items:center;border:1px solid var(--line);background:#fff;font-weight:700;color:#555;padding:0 14px;transition:.2s;line-height:1}
+.woocommerce-pagination .page-numbers a,.woocommerce-pagination .page-numbers span{min-width:42px;height:42px;display:inline-grid;place-items:center;border:1px solid var(--line);background:#fff;font-weight:700;color:var(--body2);padding:0 14px;transition:.2s;line-height:1}
 .woocommerce-pagination .page-numbers .current,.woocommerce-pagination .page-numbers a:hover{background:var(--brass);border-color:var(--brass);color:#fff}
 .woocommerce-no-products-found .woocommerce-info{margin-top:10px}
 
@@ -132,7 +132,7 @@ ul.products.grid .pc{margin:0;width:auto;float:none}
 .woocommerce div.product p.price ins,.woocommerce div.product span.price ins{text-decoration:none;background:none}
 .woocommerce .woocommerce-product-rating{display:flex;align-items:center;gap:10px;margin-bottom:14px}
 .woocommerce .woocommerce-product-rating .woocommerce-review-link{font-size:13px;color:var(--stone)}
-.woocommerce div.product .woocommerce-product-details__short-description{color:#555;line-height:1.8;margin-bottom:22px}
+.woocommerce div.product .woocommerce-product-details__short-description{color:var(--body2);line-height:1.8;margin-bottom:22px}
 .woocommerce div.product form.cart{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:0 0 26px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .woocommerce div.product form.cart .variations{width:100%;border:0;margin:0 0 6px}
 .woocommerce div.product form.cart .variations td,.woocommerce div.product form.cart .variations th{display:block;padding:0 0 8px;border:0;background:none}
@@ -161,7 +161,7 @@ ul.products.grid .pc{margin:0;width:auto;float:none}
 .woocommerce div.product .woocommerce-tabs ul.tabs li a:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brass);transform:scaleX(0);transition:.3s var(--ease)}
 .woocommerce div.product .woocommerce-tabs ul.tabs li.active a{color:var(--ink)}
 .woocommerce div.product .woocommerce-tabs ul.tabs li.active a:after,.woocommerce div.product .woocommerce-tabs ul.tabs li a:hover:after{transform:none}
-.woocommerce div.product .woocommerce-tabs .panel{margin:0;padding:0 0 10px;color:#555;line-height:1.85;max-width:980px}
+.woocommerce div.product .woocommerce-tabs .panel{margin:0;padding:0 0 10px;color:var(--body2);line-height:1.85;max-width:980px}
 .woocommerce div.product .woocommerce-tabs .panel>h2:first-child{font-size:24px;margin-bottom:14px}
 .woocommerce table.shop_attributes{width:100%;border:0;border-collapse:collapse}
 .woocommerce table.shop_attributes th,.woocommerce table.shop_attributes td{padding:14px 18px;border:0;border-bottom:1px solid var(--line);background:none;font-style:normal;text-align:left}
@@ -249,7 +249,7 @@ ul.woocommerce-order-overview li strong{display:block;font-size:16px;letter-spac
 .woocommerce-MyAccount-navigation ul{margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff}
 .woocommerce-MyAccount-navigation li{margin:0;border-bottom:1px solid var(--line)}
 .woocommerce-MyAccount-navigation li:last-child{border-bottom:0}
-.woocommerce-MyAccount-navigation a{display:block;padding:14px 20px;font-weight:600;color:#3f423a;transition:.2s}
+.woocommerce-MyAccount-navigation a{display:block;padding:14px 20px;font-weight:600;color:var(--body-strong);transition:.2s}
 .woocommerce-MyAccount-navigation a:hover,.woocommerce-MyAccount-navigation li.is-active a{background:var(--mint);color:var(--brass-d)}
 .woocommerce-MyAccount-content{min-width:0}
 .woocommerce-account:not(.logged-in) .u-columns{display:grid;grid-template-columns:1fr 1fr;gap:40px}
